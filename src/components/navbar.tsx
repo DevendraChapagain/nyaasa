@@ -4,18 +4,16 @@ import Image from "next/image";
 
 const Navbar = () => {
   return (
-    <nav className="flex items-center justify-between p-4 bg-[#1E1E1E] text-white h-[90px] w-[1280px] rounded-[8px] mx-auto mt-[4px]">
-      {/* --- Left: Logo --- */}
+    <nav
+      className="fixed top-0 left-1/2 -translate-x-1/2 z-50 flex items-center justify-between w-full max-w-[1280px] px-6 h-[90px] rounded-[8px]
+                    bg-[#1E1E1E]/4 backdrop-blur-[36px] text-white"
+    >
+      {/* Left: Logo */}
       <div className="flex items-center space-x-2">
-        <Image
-          src="/Nyaasa.png"
-          alt="Logo"
-          width={80}
-          height={42}
-        />
+        <Image src="/Nyaasa.png" alt="Logo" width={80} height={42} />
       </div>
 
-      {/* --- Center: Navigation Links --- */}
+      {/* Center: Navigation Links */}
       <ul className="flex space-x-[40px]">
         <li>
           <Link
@@ -51,7 +49,7 @@ const Navbar = () => {
         </li>
       </ul>
 
-      {/* --- Right: Button --- */}
+      {/* Right: Button */}
       <button className="bg-white text-[#1E1E1E] text-[18px] leading-[32px] tracking-[-0.04em] py-2 px-4 rounded-lg hover:bg-gray-200 transition">
         Get Started
       </button>
