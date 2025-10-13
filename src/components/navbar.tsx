@@ -52,7 +52,7 @@ const Navbar = () => {
       </ul>
 
       {/* --- Right: Button --- */}
-      <button className="bg-white text-[#1E1E1E] py-2 px-4 rounded-lg hover:bg-gray-200 transition">
+      <button className="bg-white text-[#1E1E1E] text-[18px] leading-[32px] tracking-[-0.04em] py-2 px-4 rounded-lg hover:bg-gray-200 transition">
         Get Started
       </button>
     </nav>
