@@ -1,7 +1,11 @@
-import Image from "next/image";
+import React from "react";
 
-export default function Home() {
+const Home = () => {
   return (
-    <div> Welcome</div>
+    <div className="h-[737px] w-[1280px] bg-[#3b3a3a] mt-[120px] rounded-[12px] flex items-center">
+
+    </div>
   );
-}
+};
+
+export default Home;
