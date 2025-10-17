@@ -6,6 +6,13 @@ import { Inter } from "next/font/google";
 // Font variable
 const inter = Inter({ subsets: ["latin"], display: "swap" });
 
+const Services = [
+  { id: 1, text: "Branding" },
+  { id: 2, text: "Design" },
+  { id: 3, text: "Marketing" },
+  { id: 4, text: "Development" },
+];
+
 const Home = () => {
   // Array of logo
   const logos = [
@@ -86,7 +93,7 @@ const Home = () => {
       {/*Stage Of Work Section */}
       <section className="relative flex flex-col items-center justify-center w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center">
         {/* Left Gradient Glow */}
-        <div className="absolute left-[-150px] top-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-70 -z-10"></div>
+        <div className="absolute left-[-150px] top-1/3 -translate-y-1/2 w-[664px] h-[664px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-100 -z-10"></div>
         {/* Right Gradient */}
         <div className="absolute right-[-20px] top-1/4 -translate-y-1/2 w-[302px] h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
 
@@ -100,36 +107,119 @@ const Home = () => {
           We create clean, modern visuals that help brands stand out and connect
           with the right audience.
         </p>
+
+        <div className="mt-[100px] flex gap-[60px]">
+          <div className="max-w-[522px]">
+            <h2 className="text-[48px] leading-[60px] tracking-[-0.04em] text-left">
+              Pre-seed Bootstrapped
+            </h2>
+            <p className="text-[18px] font-light leading-[28px] tracking-[-0.04em] opacity-70 text-left mt-[40px]">
+              This is POC stage. You have a hypothetical product idea, you want
+              it done & tested properly to know whether it’s worth the time and
+              resources.
+            </p>
+            <p className="text-[18px] font-light leading-[28px] tracking-[-0.04em] opacity-70 text-left mt-[28px]">
+              <span className="font-semibold opacity-100">More than 40%</span>{" "}
+              of our clients on this stage get initial investment for MVPs
+            </p>
+          </div>
+          <div className="w-[764px] h-[464px] bg-[#121212] rounded-[8px]"></div>
+        </div>
       </section>
 
+      {/* Services Section */}
 
+      <section className="flex flex-col justify-center w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center mt-[140px]">
+        <h1 className="text-white font-normal text-[90px] leading-[96px] tracking-[-0.04em] text-left">
+          Making great design
+          <br />
+          <span className="font-normal text-[90px] text-[#0F73D7] mt-[8px] inline-block text-left">
+            Simple and stress-free
+          </span>
+        </h1>
+        <p className="w-[722px] text-white text-[20px] font-light leading-[28px] tracking-[-0.04em] mt-[40px] opacity-70 max-w-[700px] text-left">
+          We create clean, modern visuals that help brands stand out and connect
+          with the right audience.
+        </p>
+
+        <div>
+          <div className="flex flex-wrap gap-[16px] justify-start mt-[40px]">
+            {Services.map((box) => (
+              <div
+                key={box.id}
+                className="relative w-[300px] h-[295px] bg-[#121212] rounded-[8px]"
+              >
+                <span className="absolute bottom-[20px] left-[20px] text-white text-[20px] font-light opacity-70">
+                  {box.text}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="relative flex flex-col items-center justify-center w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center mt-[140px]">
+        {/* Right Gradient */}
+        <div className="absolute right-[-20px] top-1/4 -translate-y-1/2 w-[302px] h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
+
+        {/* Heading */}
+        <h2 className="text-white text-[90px] font-normal leading-[98px] tracking-[-0.04em]">
+          Our Innovative <span className="text-[#0F73D7]">Project</span>
+        </h2>
+
+        {/* Subheading */}
+        <p className="w-[722px] text-white text-[20px] font-light leading-[28px] tracking-[-0.04em] mt-[40px] opacity-70 max-w-[700px]">
+          We create clean, modern visuals that help brands stand out and connect
+          with the right audience.
+        </p>
+        
+          <div className="w-[1280px] h-[550px] bg-[#0B0B0B]/60 mt-[90px] rounded-[8px] flex items-center">
+            <div className="w-[628px] h-[550px] flex flex-col justify-center pl-[40px]">
+              {/* Top spacing before "Recent Project" */}
+              <div className="text-[14px] font-light leading-[16px] tracking-[-0.04px] text-[#C59749] mb-[20px]">
+                [ Recent Project ]
+              </div>
+
+              <h1 className="text-[48px] font-normal text-white mb-[20px] items-center">
+                Valley Express
+              </h1>
+
+              <p className="w-[528px] text-white text-[20px] font-light leading-[28px] tracking-[-0.04em] opacity-70 max-w-[700px]">
+                We create clean, modern visuals that help brands stand out and
+                connect with the right audience.
+              </p>
+            </div>
+            <div className="w-[638px] h-[525px] bg-[#D9D9D9] opacity-10 rounded-[8px]"></div>
+          </div>
+      </section>
+
+      {/* Let’s build section */}
 
       <div className="relative flex flex-col items-center justify-center w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center mt-[140px]">
+        {/* Left Gradient */}
+        <div className="absolute left-[-200px] top-1/2 -translate-y-1/2 w-[664px] h-[664px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-100 -z-10"></div>
 
-      {/* Left Gradient */}
-<div className="absolute left-[-200px] top-1/2 -translate-y-1/2 w-[664px] h-[664px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-100 -z-10"></div>
+        {/* Right Gradient */}
+        <div className="absolute right-0 top-1/3 -translate-y-1/2 w-[302px] h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
 
-{/* Right Gradient */}
-<div className="absolute right-0 top-1/3 -translate-y-1/2 w-[302px] h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
+        <h1 className="text-white font-normal text-[90px] leading-[96px] tracking-[-0.04em]">
+          Let’s try to build
+          <br />
+          <span className="font-normal text-[90px] text-[#0F73D7] mt-[8px] inline-block">
+            Together
+          </span>
+        </h1>
+        <p className="w-[722px] text-white text-[20px] font-light leading-[28px] tracking-[-0.04em] mt-[40px] opacity-70 max-w-[700px]">
+          We create clean, modern visuals that help brands stand out and connect
+          with the right audience.
+        </p>
 
-      <h1 className="text-white font-normal text-[90px] leading-[96px] tracking-[-0.04em]">
-        Let’s try to build
-        <br />
-        <span className="font-normal text-[90px] text-[#0F73D7] mt-[8px] inline-block">
-          Together
-        </span>
-      </h1>
-      <p className="w-[722px] text-white text-[20px] font-light leading-[28px] tracking-[-0.04em] mt-[40px] opacity-70 max-w-[700px]">
-  We create clean, modern visuals that help brands stand out and connect with the right audience.
-</p>
-
-      <div className="mt-[48px]">
-      <button className="min-w-[154px] h-[52px] bg-white text-[#1E1E1E] text-[18px] leading-[36px] tracking-[-0.04em] py-2 px-4 rounded-lg hover:bg-gray-200 transition">
-        Book 10 min Call
-      </button>
+        <div className="mt-[48px]">
+          <button className="min-w-[154px] h-[52px] bg-white text-[#1E1E1E] text-[18px] leading-[36px] tracking-[-0.04em] py-2 px-4 rounded-lg hover:bg-gray-200 transition">
+            Book 10 min Call
+          </button>
+        </div>
       </div>
-
-    </div>
     </>
   );
 };
