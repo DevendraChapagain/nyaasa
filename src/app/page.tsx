@@ -20,9 +20,12 @@ const Home = () => {
   return (
     <>
       <section className="relative w-full max-w-[1280px] h-[737px] mt-28 mx-auto rounded-[12px] bg-transparent">
-  <img src="/image.png" alt="Hero" className="w-[1280px] h-full object-cover" />
-</section>
-
+        <img
+          src="/image.png"
+          alt="Hero"
+          className="w-[1280px] h-full object-cover"
+        />
+      </section>
 
       <section className="h-auto w-[1280px] mt-[110px] rounded-[8px] flex items-center justify-center mx-auto leading-[24px]">
         <div className="text-white text-[20px] font-light text-center opacity-90 leading-[32px] tracking-[-0.04em]">
@@ -85,7 +88,7 @@ const Home = () => {
         {/* Left Gradient Glow */}
         <div className="absolute left-[-150px] top-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-70 -z-10"></div>
         {/* Right Gradient */}
-<div className="absolute right-[-20px] top-1/4 -translate-y-1/2 w-[302px] h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
+        <div className="absolute right-[-20px] top-1/4 -translate-y-1/2 w-[302px] h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
 
         {/* Heading */}
         <h2 className="text-white text-6xl md:text-7xl font-normal leading-[98px] tracking-[-0.04em]">

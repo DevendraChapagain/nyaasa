@@ -3,6 +3,10 @@ import { Inter } from 'next/font/google'
 import "./globals.css";
 import Navbar from "@/components/navbar";
 import Hero from "@/components/hero";
+import Footer from "@/components/footer";
+
+// Font variable
+const inter = Inter({ subsets: ['latin'], display: 'swap' });
 
 export const metadata: Metadata = {
   title: "Nyaasa Creative",
