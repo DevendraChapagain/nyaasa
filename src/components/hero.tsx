@@ -6,15 +6,15 @@ const inter = Inter({ subsets: ['latin'], display: 'swap' });
 
 const Hero = () => {
   return (
-    <div className="h-[460px] w-[800px] rounded-[8px] mt-[180px] flex flex-col items-center justify-center text-center mx-auto">
+    <div className="relative flex flex-col items-center justify-center w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center">
 
       {/* Left Gradient */}
-<div className="absolute left-[-20px] top-0 h-[664px] w-[664px] bg-[radial-gradient(circle_at_left,_#0F73D7_0%,_transparent_70%)] opacity-50 -z-10" />
+<div className="absolute left-[-200px] top-1/2 -translate-y-1/2 w-[664px] h-[664px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-100 -z-10"></div>
 
 {/* Right Gradient */}
-<div className="absolute right-0 top-[40px] h-[300px] w-[300px] bg-[radial-gradient(circle_at_right,_#0F73D7_0%,_transparent_70%)] opacity-50 -z-10" />
+<div className="absolute right-0 top-1/3 -translate-y-1/2 w-[302px] h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
 
-        <div className="text-white text-[24px] leading-[24px] tracking-[-0.04em] mb-[28px]">
+        <div className="text-white text-[24px] leading-[24px] tracking-[-0.04em] mb-[28px] font-normal">
             ©2025
         </div>
       <h1 className="text-white font-normal text-[90px] leading-[96px] tracking-[-0.04em]">
@@ -33,7 +33,7 @@ const Hero = () => {
         Get Started
       </button>
       </div>
-      <div className="h-[664px] w-[664px] bg-[#083F76] mt-[40px]"></div>
+
     </div>
   );
 };

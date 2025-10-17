@@ -1,6 +1,10 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { Inter } from "next/font/google";
+
+// Font variable
+const inter = Inter({ subsets: ["latin"], display: "swap" });
 
 const Navbar = () => {
   return (
@@ -18,7 +22,7 @@ const Navbar = () => {
         <li>
           <Link
             href="/"
-            className="hover:underline text-[18px] leading-[32px] tracking-[-0.04em]"
+            className="hover:underline text-[18px] leading-[32px] tracking-[-0.04em] font-light"
           >
             Home
           </Link>
@@ -26,7 +30,7 @@ const Navbar = () => {
         <li>
           <Link
             href="/about"
-            className="hover:underline text-[18px] leading-[32px] tracking-[-0.04em]"
+            className="hover:underline text-[18px] leading-[32px] tracking-[-0.04em] font-light"
           >
             About us
           </Link>
@@ -34,7 +38,7 @@ const Navbar = () => {
         <li>
           <Link
             href="/work"
-            className="hover:underline text-[18px] leading-[32px] tracking-[-0.04em]"
+            className="hover:underline text-[18px] leading-[32px] tracking-[-0.04em] font-light"
           >
             Work
           </Link>
@@ -42,7 +46,7 @@ const Navbar = () => {
         <li>
           <Link
             href="/contact"
-            className="hover:underline text-[18px] leading-[32px] tracking-[-0.04em]"
+            className="hover:underline text-[18px] leading-[32px] tracking-[-0.04em] font-light"
           >
             Contact
           </Link>

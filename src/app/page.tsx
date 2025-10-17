@@ -1,58 +1,103 @@
-import React from "react";
+"use client";
+
+import React, { use } from "react";
+import { Inter } from "next/font/google";
+
+// Font variable
+const inter = Inter({ subsets: ["latin"], display: "swap" });
 
 const Home = () => {
+  // Array of logo
+  const logos = [
+    "/logos/logo1.png",
+    "/logos/logo2.png",
+    "/logos/logo3.png",
+    "/logos/logo4.png",
+    "/logos/logo5.png",
+    "/logos/logo6.png",
+  ];
+
   return (
     <>
-      <div className="h-[737px] w-[1280px] bg-[#3b3a3a] mt-[120px] rounded-[8px] flex items-center justify-center mx-auto">
-        <p className="text-white text-xl text-center">Image Section</p>
-      </div>
+      <section className="relative w-full max-w-[1280px] h-[737px] mt-28 mx-auto rounded-[12px] bg-transparent">
+  <img src="/image.png" alt="Hero" className="w-[1280px] h-full object-cover" />
+</section>
 
-      <div className="h-auto w-[1280px] mt-[110px] rounded-[8px] flex items-center justify-center mx-auto leading-[24px]">
-        <div className="text-white text-[18px]-regular text-center opacity-90">
+
+      <section className="h-auto w-[1280px] mt-[110px] rounded-[8px] flex items-center justify-center mx-auto leading-[24px]">
+        <div className="text-white text-[20px] font-light text-center opacity-90 leading-[32px] tracking-[-0.04em]">
           Trusted by the world’s most innovative teams
         </div>
-      </div>
-      <div className="flex justify-center items-center mt-[40px] gap-[16px]">
-        <div className="h-[140px] w-[308px] border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px] flex items-center justify-center text-white">
-          Logo
-        </div>
-        <div className="h-[140px] w-[308px] border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px] flex items-center justify-center text-white">
-          Logo
-        </div>
-        <div className="h-[140px] w-[308px] border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px] flex items-center justify-center text-white">
-          Logo
-        </div>
-        <div className="h-[140px] w-[308px] border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px] flex items-center justify-center text-white">
-          Logo
-        </div>
-      </div>
-      <div className="flex justify-center items-center mt-[16px] gap-[16px]">
-        <div className="h-[140px] w-[308px] border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px] flex items-center justify-center text-white">
-          Logo
-        </div>
-        <div className="h-[140px] w-[308px] border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px] flex items-center justify-center text-white">
-          Logo
-        </div>
-        <div className="h-[140px] w-[308px] border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px] flex items-center justify-center text-white">
-          Logo
-        </div>
-        <div className="h-[140px] w-[308px] border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px] flex items-center justify-center text-white">
-          Logo
-        </div>
-      </div>
+      </section>
+
+      <section className="relative w-full overflow-hidden py-8 mt-[28px]">
+        {[0, 1].map((rowIndex) => (
+          <div key={rowIndex} className="overflow-hidden relative">
+            <div
+              className={`flex animate-scroll gap-[16px] w-max ${
+                rowIndex === 1 ? "animate-scroll-reverse mt-[16px]" : ""
+              }`}
+            >
+              {[...logos, ...logos].map((logo, index) => (
+                <div
+                  key={index}
+                  className="flex items-center justify-center h-[140px] w-[308px] border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px]"
+                >
+                  <img
+                    src={logo}
+                    className="h-[80px] w-[120px] object-contain"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+
+        {/* Smooth infinite scroll animations */}
+        <style jsx>{`
+          @keyframes scroll {
+            0% {
+              transform: translateX(0);
+            }
+            100% {
+              transform: translateX(-50%);
+            }
+          }
+          @keyframes scroll-reverse {
+            0% {
+              transform: translateX(-50%);
+            }
+            100% {
+              transform: translateX(0);
+            }
+          }
+          .animate-scroll {
+            animation: scroll 25s linear infinite;
+          }
+          .animate-scroll-reverse {
+            animation: scroll-reverse 25s linear infinite;
+          }
+        `}</style>
+      </section>
 
       {/*Stage Of Work Section */}
+      <section className="relative flex flex-col items-center justify-center w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center">
+        {/* Left Gradient Glow */}
+        <div className="absolute left-[-150px] top-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-70 -z-10"></div>
+        {/* Right Gradient */}
+<div className="absolute right-[-20px] top-1/4 -translate-y-1/2 w-[302px] h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
 
-      <div className="h-[200px] w-[1280px] mt-[110px] rounded-[8px] flex items-center justify-center mx-auto text-white text-[90px] leading-[90px] tracking-[-0.04em]">
-        Stages of&nbsp;
-        <span className="text-[#0F73D7]">Our Work</span>
-      </div>
-      <div className="text-white text-[18px]-regular leading-[24px] opacity-70 text-center ">
-        We create clean, modern visuals that help brands stand out and connect
-        with the right audience.
-      </div>
-      <div className="h-[302px] w-[302px] mt-[40px] rounded-[100%] position: relative; bg-[#0F73D7] blur-[200px] ">
-      </div>
+        {/* Heading */}
+        <h2 className="text-white text-6xl md:text-7xl font-normal leading-[98px] tracking-[-0.04em]">
+          Stages of <span className="text-[#0F73D7]">Our Work</span>
+        </h2>
+
+        {/* Subheading */}
+        <p className="mt-[40px] text-white text-[20px] text-lg md:text-xl font-light leading-[32px] opacity-70 max-w-[720px]">
+          We create clean, modern visuals that help brands stand out and connect
+          with the right audience.
+        </p>
+      </section>
     </>
   );
 };
