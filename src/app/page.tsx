@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 
 import React, { use } from "react";
 import { Inter } from "next/font/google";
@@ -26,13 +27,16 @@ const Home = () => {
 
   return (
     <>
-      <section className="relative w-full max-w-[1280px] h-[737px] mt-28 mx-auto rounded-[12px] bg-transparent">
-        <img
-          src="/image.png"
-          alt="Hero"
-          className="w-[1280px] h-full object-cover"
-        />
-      </section>
+      <section className="relative w-full max-w-[1280px] h-[60vh] md:h-[737px] mt-28 mx-auto rounded-[12px] bg-transparent mb-[120px] overflow-hidden">
+  <Image
+    src="/image.png"
+    alt="Background showcasing creative agency visuals"
+    fill
+    priority
+    className="object-cover rounded-[12px]"
+  />
+</section>
+
 
       <section className="h-auto w-[1280px] mt-[110px] rounded-[8px] flex items-center justify-center mx-auto leading-[24px]">
         <div className="text-white text-[20px] font-light text-center opacity-90 leading-[32px] tracking-[-0.04em]">
