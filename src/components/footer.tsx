@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 const Footer = () => {
@@ -40,9 +41,14 @@ const Footer = () => {
             <div className="absolute left-[36px] top-[16px] font-light text-[20px] leading-[28px] tracking-[-0.04em] opacity-70">
               Contact
             </div>
-            <div className="absolute left-[36px] bottom-[16px] font-light text-[20px] leading-[28px] tracking-[-0.04em]">
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=info@nyasaacreatives.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute left-[36px] bottom-[16px] font-light text-[20px] leading-[28px] tracking-[-0.04em] hover:text-[#0F73D7] transition-colors duration-200"
+            >
               info@nyasaacreatives.com
-            </div>
+            </a>
           </div>
 
           <div className="h-[192px] w-[360px] border-1 border-white/12 flex items-center justify-center relative">
@@ -61,15 +67,31 @@ const Footer = () => {
               Connect
             </div>
             <div className="absolute flex flex-col left-[36px] bottom-[16px] gap-[14px]">
-              <div className=" left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em]">
+              <a
+                href="https://www.facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em] hover:text-[#0F73D7] transition-colors duration-200"
+              >
                 Facebook
-              </div>
-              <div className=" left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em]">
+              </a>
+
+              <a
+                href="https://www.instagram.com/nyaasacreatives/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em] hover:text-[#0F73D7] transition-colors duration-200"
+              >
                 Instagram
-              </div>
-              <div className=" left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em]">
+              </a>
+              <a
+                href="https://www.linkedin.com/company/nyaasa-creatives"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em] hover:text-[#0F73D7] transition-colors duration-200"
+              >
                 Linkedin
-              </div>
+              </a>
             </div>
           </div>
 
@@ -80,13 +102,28 @@ const Footer = () => {
             </div>
             <div className="absolute flex flex-col left-[36px] bottom-[16px] gap-[14px]">
               <div className=" left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em]">
-                Privacy Policy
+                <Link
+                  href="/privacy-policy"
+                  className="text-white hover:text-blue-500 transition-colors duration-300"
+                >
+                  Privacy Policy
+                </Link>
               </div>
               <div className=" left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em]">
-                Terms of Service
+                <Link
+                  href="/terms-and-conditions"
+                  className="text-white hover:text-blue-500 transition-colors duration-300"
+                >
+                  Terms & Conditions
+                </Link>
               </div>
               <div className=" left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em]">
-                Terms of Service
+                <Link
+                  href="/terms-of-service"
+                  className="text-white hover:text-blue-500 transition-colors duration-300"
+                >
+                 Terms of Service
+                </Link>
               </div>
             </div>
           </div>

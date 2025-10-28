@@ -3,6 +3,7 @@ import Image from "next/image";
 
 import React, { use } from "react";
 import { Inter } from "next/font/google";
+import Hero from "@/components/hero";
 
 // Font variable
 const inter = Inter({ subsets: ["latin"], display: "swap" });
@@ -27,6 +28,7 @@ const Home = () => {
 
   return (
     <>
+    <Hero />
       <section className="relative w-full max-w-[1280px] h-[60vh] md:h-[737px] mt-28 mx-auto rounded-[12px] bg-transparent mb-[120px] overflow-hidden">
   <Image
     src="/image.png"
