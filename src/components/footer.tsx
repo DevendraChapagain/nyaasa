@@ -4,40 +4,42 @@ import React from "react";
 const Footer = () => {
   return (
     <>
-      <div className="w-full h-[462px] mt-[120px] items-center justify-center">
-        <div className="w-full h-[462px] flex items-center justify-center">
-          <section className="w-[1086px] h-[462px] border-t border-b border-amber-50/20 flex items-center justify-center flex-col">
+      <div className="w-full  h-full h-[462px] mt-[120px] items-center justify-center">
+        <div className="w-full h-[462px] flex items-center justify-center md:flex-row flex-col">
+          <div className="w-full max-w-[1086px] h-[462px] border-t border-b border-amber-50/20 flex flex-col items-center justify-center mx-auto">
             <img
               src="/logos/Nyaasa logo footer.png"
               alt="Footer Background"
               className="w-[311px] h-[166px] object-cover opacity-100"
             />
-            <div className="font-[18px] font-light leading-[28px] tracking-[-0.004em] mt-[60px]">
-              ©2025 Nyaasa Creatives. All right reserved{" "}
+            <div className="mt-[60px] font-[18px] font-light leading-[28px] tracking-[-0.004em] text-center">
+              ©2025 Nyaasa Creatives. All right reserved
             </div>
-          </section>
+          </div>
+
           <section className="flex flex-col text-white text-[20px] font-light leading-[32px] tracking-[-0.04em]">
-            <div className="h-[116px] w-[360px] border-1 border-white/12 m-auto flex items-center justify-center">
-              {" "}
+            <div className="relative w-full sm:w-[200px] md:w-[360px] h-[116px] border border-white/12 flex items-center justify-center">
               Home
             </div>
-            <div className="h-[116px] w-[360px] border-1 border-white/12 m-auto flex items-center justify-center">
+
+            <div className="h-[116px] w-[360px] border border-white/12 m-auto flex items-center justify-center">
               {" "}
               About
             </div>
-            <div className="h-[116px] w-[360px] border-1 border-white/12 m-auto flex items-center justify-center">
+            <div className="h-[116px] w-[360px] border border-white/12 m-auto flex items-center justify-center">
               {" "}
               Work
             </div>
-            <div className="h-[116px] w-[360px] border-1 border-white/12 m-auto flex items-center justify-center">
+            <div className="h-[116px] w-[360px] border border-white/12 m-auto flex items-center justify-center">
               {" "}
               Contact
             </div>
           </section>
         </div>
+
         <div className="w-full h-[192px] flex">
           <div className="h-[192px] w-[360px] border-1 border-white/12 flex items-center justify-center relative">
-            {" "}
+            {""}
             <div className="absolute left-[36px] top-[16px] font-light text-[20px] leading-[28px] tracking-[-0.04em] opacity-70">
               Contact
             </div>
@@ -98,7 +100,7 @@ const Footer = () => {
           <div className="h-[192px] w-[360px] border-1 border-white/12 flex items-center justify-center relative">
             {" "}
             <div className="absolute left-[36px] top-[16px] font-light text-[20px] leading-[28px] tracking-[-0.04em] opacity-70">
-              Work
+              Legal Terms
             </div>
             <div className="absolute flex flex-col left-[36px] bottom-[16px] gap-[14px]">
               <div className=" left-[36px] font-light text-[16px] leading-[28px] tracking-[-0.04em]">
@@ -122,7 +124,7 @@ const Footer = () => {
                   href="/terms-of-service"
                   className="text-white hover:text-blue-500 transition-colors duration-300"
                 >
-                 Terms of Service
+                  Terms of Service
                 </Link>
               </div>
             </div>

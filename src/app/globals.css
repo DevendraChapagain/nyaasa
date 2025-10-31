@@ -25,5 +25,8 @@ body {
   font-family: 'Inter', Helvetica, sans-serif;
 }
 
+html, body {
+  overflow-x: hidden;
+}
 
- 
+
