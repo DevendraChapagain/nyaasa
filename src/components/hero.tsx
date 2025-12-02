@@ -44,8 +44,7 @@ const Hero = () => {
 opacity-70
 "
       >
-        We create clean, modern visuals that help brands stand out and connect
-        with the right audience.
+        At Nyaasa Creative, we craft impactful websites, compelling brands, and powerful marketing campaigns that drive growth.
       </p>
 
       <div className="mt-[48px]">

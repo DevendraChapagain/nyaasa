@@ -1,9 +1,9 @@
 "use client";
 import Image from "next/image";
-
 import React, { use } from "react";
 import { Inter } from "next/font/google";
 import Hero from "@/components/hero";
+import StagesSection from "@/components/StagesSection";
 
 // Font variable
 const inter = Inter({ subsets: ["latin"], display: "swap" });
@@ -15,6 +15,8 @@ const Services = [
   { id: 4, text: "Development" },
 ];
 
+
+  
 const Home = () => {
   // Array of logo
   const logos = [
@@ -98,83 +100,11 @@ const Home = () => {
         `}</style>
       </section>
 
-      {/*Stage Of Work Section */}
-      <section className="relative flex flex-col items-center justify-center w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center">
-        {/* Left Gradient Glow */}
-        <div className="absolute left-[-150px] top-1/3 -translate-y-1/2 w-[664px] h-[664px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-100 -z-10"></div>
-        {/* Right Gradient */}
-        <div className="absolute right-[-20px] top-1/4 -translate-y-1/2 w-[302px] h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
+      {/*Stage Of Work Section */}    
+ <StagesSection />
 
-        {/* Heading */}
-        <h2 className="text-white text-[60px] sm:text-5xl md:text-6xl lg:text-7xl font-normal leading-[72px] sm:leading-[56px] md:leading-[72px] lg:leading-[98px] tracking-[-0.04em]">
-          Stages of <span className="text-[#0F73D7]">Our Work</span>
-        </h2>
 
-        {/* Subheading */}
-        <p
-          className="
-  w-full               
-  max-w-[360px]        
-  sm:max-w-[500px]     
-  md:max-w-[722px]
-  text-white
-  text-[18px]
-  sm:text-[18px]       
-  md:text-[20px]       
-  font-light
-  leading-[28px]       
-  sm:leading-[28px]   
-  md:leading-[28px]    
-  tracking-[-0.04em]
-  mt-[28px]            
-  sm:mt-[30px]         
- md:mt-[40px]         
-opacity-70
-"
-        >
-          We create clean, modern visuals that help brands stand out and connect
-          with the right audience.
-        </p>
 
-        {/* <div className="mt-[100px] flex gap-[60px]">
-          <div className="max-w-[522px]">
-            <h2 className="text-[48px] leading-[60px] tracking-[-0.04em] text-left">
-              Pre-seed Bootstrapped
-            </h2>
-            <p className="text-[18px] font-light leading-[28px] tracking-[-0.04em] opacity-70 text-left mt-[40px]">
-              This is POC stage. You have a hypothetical product idea, you want
-              it done & tested properly to know whether it’s worth the time and
-              resources.
-            </p>
-            <p className="text-[18px] font-light leading-[28px] tracking-[-0.04em] opacity-70 text-left mt-[28px]">
-              <span className="font-semibold opacity-100">More than 40%</span>{" "}
-              of our clients on this stage get initial investment for MVPs
-            </p>
-          </div>
-          <div className="w-[764px] h-[464px] bg-[#121212] rounded-[8px]"></div>
-        </div> */}
-
-        <div className="mt-[100px] flex flex-col lg:flex-row gap-8 lg:gap-[60px] px-4 sm:px-6 md:px-10">
-          {/* Left Text Content */}
-          <div className="w-full lg:max-w-[522px]">
-            <h2 className="text-[32px] sm:text-[40px] md:text-[48px] leading-[40px] sm:leading-[48px] md:leading-[60px] tracking-[-0.04em] text-left text-white">
-              Pre-seed Bootstrapped
-            </h2>
-            <p className="text-[16px] sm:text-[18px] md:text-[18px] font-light leading-[24px] sm:leading-[28px] tracking-[-0.04em] opacity-70 text-left mt-6 sm:mt-8 md:mt-10">
-              This is POC stage. You have a hypothetical product idea, you want
-              it done & tested properly to know whether it’s worth the time and
-              resources.
-            </p>
-            <p className="text-[16px] sm:text-[18px] md:text-[18px] font-light leading-[24px] sm:leading-[28px] tracking-[-0.04em] opacity-70 text-left mt-4 sm:mt-7 md:mt-7">
-              <span className="font-semibold opacity-100">More than 40%</span>{" "}
-              of our clients on this stage get initial investment for MVPs
-            </p>
-          </div>
-
-          {/* Right Image/Box */}
-          <div className="w-full lg:w-[764px] h-[300px] sm:h-[400px] lg:h-[464px] bg-[#121212] rounded-[8px] mt-6 lg:mt-0"></div>
-        </div>
-      </section>
 
       {/* Services Section */}
 
@@ -217,8 +147,8 @@ opacity-70
         </h1>
 
         <p className="w-full md:w-[722px] text-white text-[18px] md:text-[20px] font-light leading-[24px] md:leading-[28px] mt-10 opacity-70 text-left">
-          We create clean, modern visuals that help brands stand out and connect
-          with the right audience.
+          Our mission is to simplify design and marketing for businesses—delivering solutions that inspire confidence, attract customers, and drive measurable results.
+
         </p>
 
         <div className="flex flex-wrap gap-4 justify-start mt-10">
