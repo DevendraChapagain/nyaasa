@@ -4,6 +4,7 @@ import React, { use } from "react";
 import { Inter } from "next/font/google";
 import Hero from "@/components/hero";
 import StagesSection from "@/components/StagesSection";
+import Button from "@/components/ui/button";
 
 // Font variable
 const inter = Inter({ subsets: ["latin"], display: "swap" });

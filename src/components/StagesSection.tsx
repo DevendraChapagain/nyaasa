@@ -72,32 +72,55 @@ export default function StagesSection() {
           )}
         </div>
 
-        <div className="w-full lg:w-[764px] h-[120px] sm:h-[400px] lg:h-[464px] bg-[#121212] rounded-[8px] mt-6 lg:mt-0"></div>
+        <div
+  className="
+    w-full 
+    h-[280px]          /* Mobile height */
+
+    sm:h-[300px]       /* Small tablets */
+    md:h-[360px]       /* iPad Portrait */
+    lg:h-[464px]       /* Desktop */
+
+    max-w-full         /* Prevent overflow */
+    lg:max-w-[764px]   /* Desktop width limit */
+
+    bg-[#121212]
+    rounded-[8px]
+    mt-6
+    lg:mt-0
+  "
+></div>
+
       </motion.div>
 
       {/* Horizontal Stepper */}
-      <div className="flex items-center  gap-4 relative ml-[54px] mt-[-40px]">
-        {stages.map((stage, i) => (
-          <div key={i} className="flex items-center">
-            {/* Step Circle */}
-            <div
-              onClick={() => setActiveIndex(i)}
-              className={`w-10 h-10 rounded-full flex items-center justify-center cursor-pointer 
-                ${
-                  activeIndex === i
-                    ? "bg-[#0F73D7] text-white"
-                    : "bg-gray-700 text-gray-300"
-                }`}
-            >
-              {String(i + 1).padStart(2, "0")}
-            </div>
-            {/* Line */}
-            {i !== stages.length - 1 && (
-              <div className="w-16 h-[2px] bg-gray-600"></div>
-            )}
-          </div>
-        ))}
+      <div className="flex items-center gap-3 sm:gap-4 flex-wrap sm:flex-nowrap mt-4 sm:mt-[0]">
+  {stages.map((stage, i) => (
+    <div key={i} className="flex items-center">
+      
+      {/* Step Circle */}
+      <div
+        onClick={() => setActiveIndex(i)}
+        className={`
+          w-10 h-10 rounded-full flex items-center justify-center cursor-pointer
+          ${
+            activeIndex === i
+              ? "bg-[#0F73D7] text-white"
+              : "bg-gray-700 text-gray-300"
+          }
+        `}
+      >
+        {String(i + 1).padStart(2, "0")}
       </div>
+
+      {/* Line */}
+      {i !== stages.length - 1 && (
+        <div className="w-10 sm:w-16 h-[2px] bg-gray-600"></div>
+      )}
+    </div>
+  ))}
+</div>
+
     </section>
   );
 }
