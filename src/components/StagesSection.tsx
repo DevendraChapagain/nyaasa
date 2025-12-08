@@ -72,18 +72,13 @@ export default function StagesSection() {
           )}
         </div>
 
-        <div className="w-full lg:w-[764px] h-[140px] sm:h-[400px] lg:h-[464px] bg-[#121212] rounded-[8px] mt-6 lg:mt-0"></div>
+        <div className="w-full lg:w-[764px] h-[120px] sm:h-[400px] lg:h-[464px] bg-[#121212] rounded-[8px] mt-6 lg:mt-0"></div>
       </motion.div>
 
-      
       {/* Horizontal Stepper */}
-      <div className="flex items-center  gap-4 relative ml-[54px]">
+      <div className="flex items-center  gap-4 relative ml-[54px] mt-[-40px]">
         {stages.map((stage, i) => (
           <div key={i} className="flex items-center">
-
-
-
-
             {/* Step Circle */}
             <div
               onClick={() => setActiveIndex(i)}
@@ -103,8 +98,6 @@ export default function StagesSection() {
           </div>
         ))}
       </div>
-
-
     </section>
   );
 }
