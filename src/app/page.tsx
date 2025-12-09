@@ -207,7 +207,7 @@ const Home = () => {
             </div>
 
             <h1 className="text-[28px] sm:text-[36px] md:text-[48px] font-normal text-white mb-[16px] sm:mb-[20px]">
-              Valley Express
+              Valley Xpress
             </h1>
 
             <p className="w-full sm:w-[450px] md:w-[528px] text-white text-[16px] sm:text-[18px] md:text-[20px] font-light leading-[26px] sm:leading-[28px] tracking-[-0.04em] opacity-70">
