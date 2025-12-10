@@ -16,8 +16,6 @@ const Services = [
   { id: 4, text: "Development" },
 ];
 
-
-  
 const Home = () => {
   // Array of logo
   const logos = [
@@ -101,11 +99,8 @@ const Home = () => {
         `}</style>
       </section>
 
-      {/*Stage Of Work Section */}    
- <StagesSection />
-
-
-
+      {/*Stage Of Work Section */}
+      <StagesSection />
 
       {/* Services Section */}
 
@@ -148,8 +143,9 @@ const Home = () => {
         </h1>
 
         <p className="w-full md:w-[722px] text-white text-[18px] md:text-[20px] font-light leading-[24px] md:leading-[28px] mt-10 opacity-70 text-left">
-          Our mission is to simplify design and marketing for businesses—delivering solutions that inspire confidence, attract customers, and drive measurable results.
-
+          Our mission is to simplify design and marketing for
+          businesses—delivering solutions that inspire confidence, attract
+          customers, and drive measurable results.
         </p>
 
         <div className="flex flex-wrap gap-4 justify-start mt-10">
@@ -199,7 +195,7 @@ const Home = () => {
         </p>
 
         {/* Project Card */}
-        <div className="w-full md:w-[1280px] bg-[#0B0B0B]/60 mt-[60px] md:mt-[90px] rounded-[8px] flex flex-col md:flex-row items-center md:items-stretch overflow-hidden">
+        <div className="w-full md:w-[1280px] bg-[#0B0B0B]/40 mt-[60px] md:mt-[90px] rounded-[8px] flex flex-col md:flex-row items-center md:items-stretch overflow-hidden">
           {/* Left Content */}
           <div className="w-full md:w-[628px] flex flex-col justify-center p-6 md:pl-[40px] md:py-0 text-left">
             <div className="text-[12px] sm:text-[14px] font-light leading-[16px] tracking-[-0.04px] text-[#C59749] mb-[12px] sm:mb-[20px]">
@@ -211,9 +207,14 @@ const Home = () => {
             </h1>
 
             <p className="w-full sm:w-[450px] md:w-[528px] text-white text-[16px] sm:text-[18px] md:text-[20px] font-light leading-[26px] sm:leading-[28px] tracking-[-0.04em] opacity-70">
-              We create clean, modern visuals that help brands stand out and
-              connect with the right audience.
+              Complete digital rebrand, website revamp, and marketing campaigns
+              that boosted engagement by 40%.
             </p>
+            <div className="mt-[42px]">
+              <button className="w-[130px] h-[44px] bg-white text-[#1E1E1E] text-[16px] rounded-lg hover:bg-gray-200 transition">
+                View Details
+              </button>
+            </div>
           </div>
 
           {/* Right Image Box */}

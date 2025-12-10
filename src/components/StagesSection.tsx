@@ -61,11 +61,11 @@ export default function StagesSection() {
   initial={{ opacity: 0, x: 50 }}
   animate={{ opacity: 1, x: 0 }}
   transition={{ duration: 0.4 }}
-  className="mt-[110px] h-[522px] flex flex-col lg:flex-row gap-8 lg:gap-[60px] px-4 sm:px-6 md:px-10 items-start"
+  className="mt-[110px] max-h-[522px] flex flex-col lg:flex-row gap-8 lg:gap-[60px] sm:px-6 md:px-10 items-start"
 >
   {/* Left Text */}
   <div className="w-full lg:max-w-[730px] text-left">
-    <h2 className="text-[32px] sm:text-[40px] md:text-[48px] leading-[40px] sm:leading-[48px] md:leading-[60px] tracking-[-0.04em] text-white mb-6">
+    <h2 className="text-[32px] sm:text-[40px] md:text-[48px] leading-[40px] sm:leading-[48px] md:leading-[60px] tracking-[-0.04em] text-white mb-[40px]">
       {stages[activeIndex].title}
     </h2>
 
@@ -74,7 +74,7 @@ export default function StagesSection() {
     </p>
 
     {stages[activeIndex].extra && (
-      <p className="text-[16px] sm:text-[18px] md:text-[18px] font-medium opacity-100 mt-6">
+      <p className="text-[16px] sm:text-[18px] md:text-[18px] font-medium opacity-100 mt-[28px]">
         {stages[activeIndex].extra}
       </p>
     )}
@@ -94,7 +94,7 @@ export default function StagesSection() {
 
 
       {/* Stepper Section */}
-      <div className="w-full flex justify-center sm:justify-start mt-[-90px]">
+      <div className="w-full flex justify-center sm:justify-start mt-[-40px]">
         <div className="flex items-center gap-3 sm:gap-4 flex-wrap sm:flex-nowrap">
 
           {stages.map((_, i) => (
