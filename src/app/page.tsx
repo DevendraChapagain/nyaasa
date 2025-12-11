@@ -5,6 +5,7 @@ import { Inter } from "next/font/google";
 import Hero from "@/components/hero";
 import StagesSection from "@/components/StagesSection";
 import Button from "@/components/ui/button";
+import Logo from "@/components/logo";
 
 // Font variable
 const inter = Inter({ subsets: ["latin"], display: "swap" });
@@ -17,26 +18,9 @@ const Services = [
 ];
 
 const Home = () => {
-  // Array of logo
-  const logos = [
-    "/logos/Miss Vibhaa.png",
-    "/logos/Morph mgz.png",
-    "/logos/Nathm.png",
-    "/logos/skp care.png",
-    "/logos/Valley.png",
-    "/logos/zmat ai.png",
-    "/logos/Guided Photography Tours (1).png",
-    "/logos/zmat ai.png",
-    "/logos/Nepal Line Producer (1).png",
-    "/logos/Doty.png",
-    "/logos/Shinfhujwala Hydropower.png",
-    "/logos/Flex fitness.png",
-    "/logos/Flims & AdFlims.png",
-    "/logos/MISS UNIVERSE.png",
-  ];
-
   return (
     <>
+      {/* Hero Component */}
       <Hero />
 
       <section className="relative w-full sm:w-[90%] md:w-[85%] lg:w-[1280px] h-[60vh] sm:h-[60vh] md:h-[737px] mt-28 mx-auto rounded-[12px] bg-transparent mb-[120px] overflow-hidden">
@@ -49,98 +33,13 @@ const Home = () => {
         />
       </section>
 
-      <section className="h-auto w-full sm:w-[90%] md:w-[85%] lg:w-[1280px] mt-[110px] rounded-[8px] flex items-center justify-center mx-auto leading-[24px]">
-        <div className="text-white text-[16px] sm:text-[18px] md:text-[20px] font-light text-center opacity-90 leading-[24px] sm:leading-[28px] md:leading-[32px] tracking-[-0.04em]">
-          Trusted by the world’s most innovative teams
-        </div>
-      </section>
+      {/*Partner and client Component */}
+      <Logo />
 
-      <section className="relative w-full overflow-hidden py-4 mt-[28px]">
-        {[0, 1].map((rowIndex) => (
-          <div key={rowIndex} className="overflow-hidden relative">
-            <div
-              className={`flex animate-scroll gap-[12px] sm:gap-[16px] w-max ${
-                rowIndex === 1
-                  ? "animate-scroll-reverse mt-[12px] sm:mt-[16px]"
-                  : ""
-              }`}
-            >
-              {[...logos, ...logos].map((logo, index) => (
-                <div
-                  key={index}
-                  className="flex items-center justify-center h-[100px] sm:h-[140px] w-[200px] sm:w-[308px] border-[1.2px] sm:border-[1.4px] border-[#181F25] border-opacity-10 rounded-[4px]"
-                >
-                  <img
-                    src={logo}
-                    className="h-[100px] sm:h-[80px] w-[200px] sm:w-[120px] object-contain"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        ))}
-
-        {/* Smooth infinite scroll animations */}
-        <style jsx>{`
-          @keyframes scroll {
-            0% {
-              transform: translateX(0);
-            }
-            100% {
-              transform: translateX(-50%);
-            }
-          }
-          @keyframes scroll-reverse {
-            0% {
-              transform: translateX(-50%);
-            }
-            100% {
-              transform: translateX(0);
-            }
-          }
-          .animate-scroll {
-            animation: scroll 60s linear infinite;
-          }
-          .animate-scroll-reverse {
-            animation: scroll-reverse 60s linear infinite;
-          }
-        `}</style>
-      </section>
-
-      {/*Stage Of Work Section */}
+      {/*Stage Of Work Component */}
       <StagesSection />
 
       {/* Services Section */}
-
-      {/* <section className="flex flex-col justify-center w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center mt-[140px]">
-        <h1 className="text-white font-normal text-[90px] leading-[96px] tracking-[-0.04em] text-left">
-          Making great design
-          <br />
-          <span className="font-normal text-[90px] text-[#0F73D7] mt-[8px] inline-block text-left">
-            Simple and stress-free
-          </span>
-        </h1>
-        <p className="w-[722px] text-white text-[20px] font-light leading-[28px] tracking-[-0.04em] mt-[40px] opacity-70 max-w-[700px] text-left">
-          We create clean, modern visuals that help brands stand out and connect
-          with the right audience.
-        </p>
-
-        <div>
-          <div className="flex flex-wrap gap-[16px] justify-start mt-[40px]">
-            {Services.map((box) => (
-              <div
-                key={box.id}
-                className="relative w-[300px] h-[295px] bg-[#121212] rounded-[8px]"
-              >
-                <span className="absolute bottom-[20px] left-[20px] text-white text-[20px] font-light opacity-70">
-                  {box.text}
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section> */}
-
       <section className="flex flex-col justify-center items-start w-full max-w-[1280px] mx-auto my-[80px] px-4">
         <h1 className="text-white font-normal text-[60px] md:text-[90px] leading-[68px] md:leading-[96px] tracking-[-0.04em] text-left">
           Making Great Design

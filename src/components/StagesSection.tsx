@@ -10,7 +10,7 @@ const stages = [
     desc: `Solutions designed for startups and emerging businesses looking to validate ideas quickly and cost-effectively.`,
     extra:
       "More than 40% of our clients on this stage get initial investment for MVPs",
-      image: "/logos/bg.jpg",
+    image: "/logos/bg.jpg",
   },
   {
     title: "Ideation & Strategy",
@@ -21,15 +21,16 @@ const stages = [
   {
     title: "Execution & Design",
     desc: "Crafting visually compelling, user-friendly products and services that engage your audience and drive results.",
-    extra: "Our designs follow UX/UI best practices to ensure intuitive experiences.",
+    extra:
+      "Our designs follow UX/UI best practices to ensure intuitive experiences.",
     image: "/logos/bg.jpg",
   },
   {
     title: "Growth & Optimization",
     desc: "Continuous improvement backed by data analytics, testing, and performance optimization.",
-    extra: "Helps businesses scale efficiently while improving conversion and retention rates.",
+    extra:
+      "Helps businesses scale efficiently while improving conversion and retention rates.",
     image: "/logos/bg.jpg",
-    
   },
 ];
 
@@ -38,7 +39,6 @@ export default function StagesSection() {
 
   return (
     <section className="relative w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center">
-
       {/* Left Gradient */}
       <div className="absolute left-[-280px] top-1/2 -translate-y-1/2 w-[664px] h-[664px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-100 -z-10"></div>
 
@@ -50,89 +50,98 @@ export default function StagesSection() {
         Stages of <span className="text-[#0F73D7]">Our Work</span>
       </h2>
 
-      <p className="w-full max-w-[722px] text-white text-[18px] md:text-[20px] font-light leading-[28px] opacity-70 mt-[28px] sm:mt-[30px] md:mt-[40px] mx-auto">
-        We believe in clarity, collaboration, and creativity. Every project
-        follows a structured process to ensure seamless execution.
-      </p>
+      <p className="w-full max-w-[722px] text-white text-[16px] sm:text-[18px] md:text-[20px] font-light leading-[24px] sm:leading-[28px] md:leading-[28px] opacity-70 mt-7 sm:mt-8 md:mt-10 text-left lg:text-center mx-auto">
+  We believe in clarity, collaboration, and creativity. Every project
+  follows a structured process to ensure seamless execution.
+</p>
+
+
 
       {/* Stage Content */}
 
-
-<motion.div
-  key={activeIndex}
-  initial={{ opacity: 0, x: 50 }}
-  animate={{ opacity: 1, x: 0 }}
-  transition={{ duration: 0.4 }}
-  className="
-    mt-[110px]
-    max-h-[522px]
-    flex flex-col lg:flex-row
+      <motion.div
+        key={activeIndex}
+        initial={{ opacity: 0, x: 50 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 0.4 }}
+        className="
+         flex flex-col lg:flex-row
     gap-8 lg:gap-[60px]
-    px-0        // no unwanted left & right spacing
-    sm:px-4     // small padding on mobile
-    lg:px-0     // remove on large screens
+    w-full max-h-[522px]
+
+    mt-[60px]
+    sm:mt-[60px]
+    md:mt-[60px]
+    lg:mt-[110px]
+    px-4
+    sm:px-4
+    md:px-4
+    lg:px-0
+
     items-start
   "
->
-  {/* Left Text */}
-  <div className="w-full lg:max-w-[730px] text-left">
-    <h2 className="
+      >
+        {/* Left Text */}
+        <div className="w-full lg:max-w-[730px] text-left">
+          <h2
+            className="
       text-[28px] sm:text-[36px] md:text-[44px] lg:text-[48px]
       leading-[36px] sm:leading-[44px] md:leading-[52px] lg:leading-[60px]
       tracking-[-0.04em]
       text-white
       mb-[20px] sm:mb-[30px] md:mb-[40px]
-    ">
-      {stages[activeIndex].title}
-    </h2>
+    "
+          >
+            {stages[activeIndex].title}
+          </h2>
 
-    <p className="
+          <p
+            className="
       text-[16px] sm:text-[18px]
       font-light
       leading-[24px] sm:leading-[28px]
       opacity-70
-    ">
-      {stages[activeIndex].desc}
-    </p>
+    "
+          >
+            {stages[activeIndex].desc}
+          </p>
 
-    {stages[activeIndex].extra && (
-      <p className="
+          {stages[activeIndex].extra && (
+            <p
+              className="
         text-[16px] sm:text-[18px]
         font-medium
         mt-[20px]
         opacity-100
-      ">
-        {stages[activeIndex].extra}
-      </p>
-    )}
-  </div>
+      "
+            >
+              {stages[activeIndex].extra}
+            </p>
+          )}
+        </div>
 
-  {/* Right Image */}
-  <div className="w-full lg:max-w-[764px] mt-6 lg:mt-0 rounded-[8px] overflow-hidden">
-    <Image
-      src={stages[activeIndex].image}
-      alt={stages[activeIndex].title}
-      width={764}
-      height={464}
-      className="
+        {/* Right Image */}
+        <div className="w-full lg:max-w-[764px] mt-6 lg:mt-0 rounded-[8px] overflow-hidden">
+          <Image
+            src={stages[activeIndex].image}
+            alt={stages[activeIndex].title}
+            width={764}
+            height={464}
+            className="
         w-full
         h-[260px] sm:h-[300px] md:h-[360px] lg:h-[464px]
         object-cover
         rounded-[8px]
       "
-    />
-  </div>
-</motion.div>
-
-
+          />
+        </div>
+      </motion.div>
 
       {/* Stepper Section */}
-      <div className="w-full flex justify-center sm:justify-start mt-[-40px]">
-        <div className="flex items-center gap-3 sm:gap-4 flex-wrap sm:flex-nowrap">
-
+      <div className="w-full flex justify-center lg:justify-start mt-10 lg:mt-[-40px]">
+        <div className="flex items-center gap-3 sm:gap-4 flex-wrap sm:flex-nowrap md:justify-center">
           {stages.map((_, i) => (
             <div key={i} className="flex items-center">
-
               {/* Step Circle */}
               <button
                 onClick={() => setActiveIndex(i)}
@@ -155,7 +164,6 @@ export default function StagesSection() {
               )}
             </div>
           ))}
-
         </div>
       </div>
     </section>
