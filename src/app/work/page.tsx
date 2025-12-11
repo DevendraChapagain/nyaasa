@@ -11,35 +11,35 @@ const Services = [
 
 const stages = [
   {
-    title: "Morph Magazine",
+    title: "Sa Re Ga Ma Pa Li’l Champs Nepal",
     desc: `Solutions designed for startups and emerging businesses looking to validate ideas quickly and cost-effectively.`,
     extra:
       "More than 40% of our clients on this stage get initial investment for MVPs",
     image: "/logos/bg.jpg",
-    work: ["Marketing", "Development"],
+    work: ["End-to-End Digital Production", "Social Media Strategy"],
   },
   {
     title: "Valley Xpress",
-    desc: "Complete digital rebrand, website revamp, and marketing campaigns that boosted engagement by 40%.",
+    desc: "We managed the client's entire social media presence, encompassing strategic planning, creative design, and content execution. Our work involved developing the overarching social media strategy, designing all proprietary graphics, and managing the daily posting calendar to ensure consistent brand representation and growth.Complete digital rebrand, website revamp, and marketing campaigns that boosted engagement by 40%.",
     extra: "",
     image: "/logos/bg.jpg",
-    work: ["Marketing", "Development"],
+    work: ["Comprehensive Social Media Management"],
   },
   {
-    title: "Ad Films Nepal",
+    title: "Miss Universe Nepal",
     desc: "Crafting visually compelling, user-friendly products and services that engage your audience and drive results.",
     extra:
       "Our designs follow UX/UI best practices to ensure intuitive experiences.",
     image: "/logos/bg.jpg",
-    work: ["Marketing", "Development"],
+    work: ["Digital & Social Media Strategy and Execution"],
   },
   {
-    title: "Growth & Optimization",
-    desc: "Continuous improvement backed by data analytics, testing, and performance optimization.",
+    title: "Miss Vibhaa 2025",
+    desc: "We handled the stage's visual and on-screen elements. This specialty project involved designing and implementing all display animations and screen graphics—from converting static assets into dynamic visual experiences to managing the final display output shown on the stage screens during the event.",
     extra:
       "Helps businesses scale efficiently while improving conversion and retention rates.",
     image: "/logos/bg.jpg",
-    work: ["Marketing", "Development"],
+    work: ["Stage Display Animation and Motion Graphics"],
   },
 ];
 

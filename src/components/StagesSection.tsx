@@ -56,41 +56,74 @@ export default function StagesSection() {
       </p>
 
       {/* Stage Content */}
-     <motion.div
+
+
+<motion.div
   key={activeIndex}
   initial={{ opacity: 0, x: 50 }}
   animate={{ opacity: 1, x: 0 }}
   transition={{ duration: 0.4 }}
-  className="mt-[110px] max-h-[522px] flex flex-col lg:flex-row gap-8 lg:gap-[60px] sm:px-6 md:px-10 items-start"
+  className="
+    mt-[110px]
+    max-h-[522px]
+    flex flex-col lg:flex-row
+    gap-8 lg:gap-[60px]
+    px-0        // no unwanted left & right spacing
+    sm:px-4     // small padding on mobile
+    lg:px-0     // remove on large screens
+    items-start
+  "
 >
   {/* Left Text */}
   <div className="w-full lg:max-w-[730px] text-left">
-    <h2 className="text-[32px] sm:text-[40px] md:text-[48px] leading-[40px] sm:leading-[48px] md:leading-[60px] tracking-[-0.04em] text-white mb-[40px]">
+    <h2 className="
+      text-[28px] sm:text-[36px] md:text-[44px] lg:text-[48px]
+      leading-[36px] sm:leading-[44px] md:leading-[52px] lg:leading-[60px]
+      tracking-[-0.04em]
+      text-white
+      mb-[20px] sm:mb-[30px] md:mb-[40px]
+    ">
       {stages[activeIndex].title}
     </h2>
 
-    <p className="text-[16px] sm:text-[18px] md:text-[18px] font-light leading-[24px] sm:leading-[28px] opacity-70">
+    <p className="
+      text-[16px] sm:text-[18px]
+      font-light
+      leading-[24px] sm:leading-[28px]
+      opacity-70
+    ">
       {stages[activeIndex].desc}
     </p>
 
     {stages[activeIndex].extra && (
-      <p className="text-[16px] sm:text-[18px] md:text-[18px] font-medium opacity-100 mt-[28px]">
+      <p className="
+        text-[16px] sm:text-[18px]
+        font-medium
+        mt-[20px]
+        opacity-100
+      ">
         {stages[activeIndex].extra}
       </p>
     )}
   </div>
 
-  {/* Right Image Box */}
+  {/* Right Image */}
   <div className="w-full lg:max-w-[764px] mt-6 lg:mt-0 rounded-[8px] overflow-hidden">
     <Image
       src={stages[activeIndex].image}
       alt={stages[activeIndex].title}
-      width={764}       // optional: max image width
-      height={464}      // optional: max image height
-      className="w-full h-[280px] sm:h-[300px] md:h-[360px] lg:h-[464px] object-cover rounded-[8px]"
+      width={764}
+      height={464}
+      className="
+        w-full
+        h-[260px] sm:h-[300px] md:h-[360px] lg:h-[464px]
+        object-cover
+        rounded-[8px]
+      "
     />
   </div>
 </motion.div>
+
 
 
       {/* Stepper Section */}
