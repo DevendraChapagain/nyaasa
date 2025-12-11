@@ -49,7 +49,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               className="absolute left-[36px] bottom-[16px] font-light text-[20px] leading-[28px] tracking-[-0.04em] hover:text-[#0F73D7] transition-colors duration-200"
             >
-              info@nyasaacreatives.com
+              nyaasacreatives@gmail.com
             </a>
           </div>
 

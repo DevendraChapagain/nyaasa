@@ -19,12 +19,20 @@ const Services = [
 const Home = () => {
   // Array of logo
   const logos = [
-    "/logos/logo1.png",
-    "/logos/logo2.png",
-    "/logos/logo3.png",
-    "/logos/logo4.png",
-    "/logos/logo5.png",
-    "/logos/logo6.png",
+    "/logos/Miss Vibhaa.png",
+    "/logos/Morph mgz.png",
+    "/logos/Nathm.png",
+    "/logos/skp care.png",
+    "/logos/Valley.png",
+    "/logos/zmat ai.png",
+    "/logos/Guided Photography Tours (1).png",
+    "/logos/zmat ai.png",
+    "/logos/Nepal Line Producer (1).png",
+    "/logos/Doty.png",
+    "/logos/Shinfhujwala Hydropower.png",
+    "/logos/Flex fitness.png",
+    "/logos/Flims & AdFlims.png",
+    "/logos/MISS UNIVERSE.png",
   ];
 
   return (
@@ -64,7 +72,7 @@ const Home = () => {
                 >
                   <img
                     src={logo}
-                    className="h-[60px] sm:h-[80px] w-[100px] sm:w-[120px] object-contain"
+                    className="h-[100px] sm:h-[80px] w-[200px] sm:w-[120px] object-contain"
                   />
                 </div>
               ))}
@@ -91,10 +99,10 @@ const Home = () => {
             }
           }
           .animate-scroll {
-            animation: scroll 25s linear infinite;
+            animation: scroll 60s linear infinite;
           }
           .animate-scroll-reverse {
-            animation: scroll-reverse 25s linear infinite;
+            animation: scroll-reverse 60s linear infinite;
           }
         `}</style>
       </section>
