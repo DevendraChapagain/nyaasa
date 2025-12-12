@@ -82,7 +82,7 @@ const Navbar = () => {
   return (
     <nav
       className="fixed top-0 inset-x-0 z-50 flex items-center justify-between w-full
-           md:max-w-[1280px] md:left-1/2 md:-translate-x-1/2
+           md:max-w-[1440px] md:left-1/2 md:-translate-x-1/2
            px-4 sm:px-6 md:px-10 h-[70px] md:h-[90px] rounded-[8px]
           bg-[#FFFFFF]/4 backdrop-blur-[36px] text-white transition-all "
     >
@@ -154,7 +154,7 @@ const Navbar = () => {
         <div
           className="absolute top-[70px] left-0 w-full bg-[#1E1E1E]/92 backdrop-blur-[36px]
              flex flex-col items-start space-y-6 py-6 px-6 md:hidden z-40 animate-fade-in transition-all rounded-[4px] mt-[2px]"
-             style={{ WebkitBackdropFilter: "blur(36px)" }}
+          style={{ WebkitBackdropFilter: "blur(36px)" }}
         >
           <Link
             href="/"
@@ -194,8 +194,3 @@ const Navbar = () => {
 };
 
 export default Navbar;
-
-
-
-
-

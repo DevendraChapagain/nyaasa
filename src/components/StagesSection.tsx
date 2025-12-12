@@ -38,7 +38,7 @@ export default function StagesSection() {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <section className="relative w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center">
+    <section className="relative w-full max-w-[1440px] mx-auto my-[120px] px-4 text-center">
       {/* Left Gradient */}
       <div className="absolute left-[-280px] top-1/2 -translate-y-1/2 w-[664px] h-[664px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-100 -z-10"></div>
 

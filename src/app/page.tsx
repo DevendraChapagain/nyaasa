@@ -4,7 +4,6 @@ import React, { use } from "react";
 import { Inter } from "next/font/google";
 import Hero from "@/components/hero";
 import StagesSection from "@/components/StagesSection";
-import Button from "@/components/ui/button";
 import Logo from "@/components/logo";
 
 // Font variable
@@ -23,7 +22,7 @@ const Home = () => {
       {/* Hero Component */}
       <Hero />
 
-      <section className="relative w-full sm:w-[90%] md:w-[85%] lg:w-[1280px] h-[60vh] sm:h-[60vh] md:h-[737px] mt-28 mx-auto rounded-[12px] bg-transparent mb-[120px] overflow-hidden">
+      <section className="relative w-full sm:w-[90%] md:w-[85%] max-w-[1440px] h-[60vh] sm:h-[60vh] md:h-[737px] mt-28 mx-auto rounded-[12px] bg-transparent mb-[120px] overflow-hidden">
         <Image
           src="/image.png"
           alt="Background showcasing creative agency visuals"
@@ -40,7 +39,7 @@ const Home = () => {
       <StagesSection />
 
       {/* Services Section */}
-      <section className="flex flex-col justify-center items-start w-full max-w-[1280px] mx-auto my-[80px] px-4">
+      <section className="flex flex-col justify-center items-start w-full max-w-[1440px] mx-auto my-[80px] px-4">
         <h1 className="text-white font-normal text-[60px] md:text-[90px] leading-[68px] md:leading-[96px] tracking-[-0.04em] text-left">
           Making Great Design
           <br />
@@ -86,7 +85,7 @@ const Home = () => {
         </div>
       </section>
 
-      <section className="relative flex flex-col items-center justify-center w-full max-w-[1280px] mx-auto my-[120px] px-4 text-center mt-[140px]">
+      <section className="relative flex flex-col items-center justify-center w-full max-w-[1440px] mx-auto my-[120px] px-4 text-center mt-[140px]">
         {/* Right Gradient */}
         <div className="absolute right-[-20px] top-1/4 -translate-y-1/2 w-[200px] sm:w-[250px] md:w-[302px] h-[200px] sm:h-[250px] md:h-[302px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[180px] opacity-100 -z-10" />
 
@@ -131,7 +130,7 @@ const Home = () => {
 
       {/* Let’s build section */}
 
-      <div className="relative flex flex-col items-center justify-center w-full max-w-[1280px] mx-auto my-[80px] sm:my-[100px] md:my-[120px] px-4 text-center mt-[100px] sm:mt-[120px] md:mt-[140px]">
+      <div className="relative flex flex-col items-center justify-center w-full max-w-[1440px] mx-auto my-[80px] sm:my-[100px] md:my-[120px] px-4 text-center mt-[100px] sm:mt-[120px] md:mt-[140px]">
         {/* Left Gradient */}
         <div className="absolute left-[-150px] sm:left-[-200px] top-1/2 -translate-y-1/2 w-[300px] sm:w-[500px] md:w-[664px] h-[300px] sm:h-[500px] md:h-[664px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[150px] sm:blur-[180px] md:blur-[200px] opacity-100 -z-10"></div>
 

@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ["latin"], display: "swap" });
 
 const Hero = () => {
   return (
-    <div className="relative flex flex-col items-center justify-center w-full md:max-w-[1280px] mx-auto my-[60px] sm:my-[80px] md:my-[120px] px-4 text-center mt-[120px] sm:mt-[120px] md:mt-[120px]">
+    <div className="relative flex flex-col items-center justify-center w-full md:max-w-[1440px] mx-auto my-[60px] sm:my-[80px] md:my-[120px] px-4 text-center mt-[120px] sm:mt-[120px] md:mt-[120px]">
       {/* Left Gradient */}
       <div className="absolute left-[-200px] top-1/2 -translate-y-1/2 w-[664px] h-[664px] rounded-full bg-gradient-to-r from-[#0F73D7] to-transparent blur-[200px] opacity-100 -z-10"></div>
 

@@ -23,7 +23,7 @@ const logo = () => {
 
   return (
     <div>
-      <section className="h-auto w-full sm:w-[90%] md:w-[85%] lg:w-[1280px] mt-[110px] rounded-[8px] flex items-center justify-center mx-auto leading-[24px]">
+      <section className="h-auto w-full sm:w-[90%] md:w-[85%] max-w-[1440px] mt-[110px] rounded-[8px] flex items-center justify-center mx-auto leading-[24px]">
         <div className="text-white text-[16px] sm:text-[18px] md:text-[20px] font-light text-center opacity-90 leading-[24px] sm:leading-[28px] md:leading-[32px] tracking-[-0.04em]">
           Trusted by the world’s most innovative teams
         </div>
