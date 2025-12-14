@@ -49,7 +49,7 @@ const logo = () => {
                     alt="Responsive Image"
                     width={100} // maximum width (desktop)
                     height={100} // maximum height (desktop)
-                    className="h-[80px] sm:h-[100px] md:h-[120px] lg:h-[150px] w-[120px] sm:w-[150px] md:w-[180px] lg:w-[200px] object-contain"
+                    className="h-[80px] sm:h-[100px] md:h-[120px] lg:h-[90px] w-[100px] sm:w-[150px] md:w-[180px] lg:w-[200px] object-contain"
                   />
                 </div>
               ))}
