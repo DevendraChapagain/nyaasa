@@ -30,3 +30,38 @@ html, body {
 }
 
 
+/* heading */
+.primary-heading {
+  @apply text-white font-normal tracking-[-0.04em] text-left
+         text-[60px] md:text-[90px]
+         leading-[68px] md:leading-[96px];
+}
+
+.focused-heading {
+  @apply text-[#0F73D7]
+         text-[60px] md:text-[90px]
+         leading-[68px] md:leading-[96px]
+         ;
+}
+
+
+.p {
+  @apply w-full sm:w-full md:max-w-[1080px] md:w-full text-white text-[18px] sm:text-[18px] md:text-[20px] font-light leading-[24px] sm:leading-[26px] md:leading-[28px] tracking-[-0.04em] mt-10 sm:mt-[30px] md:mt-[40px] opacity-70 text-center;
+}
+
+
+
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  
+  animation: scroll 8s linear infinite;
+}

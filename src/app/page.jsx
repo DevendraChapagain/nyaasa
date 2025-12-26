@@ -4,6 +4,7 @@ import React, { use } from "react";
 import { Inter } from "next/font/google";
 import Hero from "@/components/hero";
 import StagesSection from "@/components/StagesSection";
+import Serviceslist from "@/components/services";
 import Logo from "@/components/logo";
 
 // Font variable
@@ -39,51 +40,7 @@ const Home = () => {
       <StagesSection />
 
       {/* Services Section */}
-      <section className="flex flex-col justify-center items-start w-full max-w-[1440px] mx-auto my-[80px] px-4">
-        <h1 className="text-white font-normal text-[60px] md:text-[90px] leading-[68px] md:leading-[96px] tracking-[-0.04em] text-left">
-          Making Great Design
-          <br />
-          <span className="text-[#0F73D7] text-[60px] md:text-[90px] mt-2 inline-block">
-            Simple And Stress-Free
-          </span>
-        </h1>
-
-        <p className="w-full md:w-[722px] text-white text-[18px] md:text-[20px] font-light leading-[24px] md:leading-[28px] mt-10 opacity-70 text-left">
-          Our mission is to simplify design and marketing for
-          businesses—delivering solutions that inspire confidence, attract
-          customers, and drive measurable results.
-        </p>
-
-        <div className="flex flex-wrap gap-4 justify-start mt-10">
-          {Services.map((box) => (
-            <div
-              key={box.id}
-              className="
-        relative
-        flex-auto        /* Allow card to grow/shrink based on space */
-        min-w-[280px]    /* Minimum width on small screens */
-        max-w-[380px]    /* Maximum width for sm devices */
-        md:w-[300px]     /* Fixed width on tablets */
-        lg:w-[300px]     /* Fixed width on desktop */
-        h-[250px]
-        sm:h-[280px]
-        md:h-[295px]
-        lg:h-[295px]
-        bg-[#121212]
-        rounded-[8px]
-        hover:bg-[#0F73D7]
-        hover:text-white
-        transition
-        duration-300
-      "
-            >
-              <span className="absolute bottom-5 left-5 text-white text-[16px] md:text-[20px] font-light opacity-70">
-                {box.text}
-              </span>
-            </div>
-          ))}
-        </div>
-      </section>
+      <Serviceslist />
 
       <section className="relative flex flex-col items-center justify-center w-full max-w-[1440px] mx-auto my-[120px] px-4 text-center mt-[140px]">
         {/* Right Gradient */}
